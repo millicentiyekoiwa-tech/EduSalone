@@ -1,0 +1,2 @@
+# EduSalone
+Educational app
